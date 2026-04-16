@@ -1,6 +1,7 @@
 # Awesome Decentralized Autonomous Organizations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 ## Description
+- [RustChain](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity blockchain. Old computers earn more than new ones.
 
 A curated list of resources and projects for decentralized autonomous organizations, or DAOs. Everything needed to start or to become involved in DAOs.
 
