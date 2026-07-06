@@ -92,6 +92,7 @@ A DAO, or Decentralized Autonomous Organization, is a digital organization that 
 - [Avalanche](https://avax.network/)
 - [Celo](https://celo.org/)
 - [Gnosis Chain](https://gnosis.io/)
+- [Radix](https://www.radixdlt.com/)
 
 ### EVM-Compatible Chains (L1 and L2)
 - [Arbitrum](https://arbitrum.io/)
@@ -136,6 +137,7 @@ A DAO, or Decentralized Autonomous Organization, is a digital organization that 
 ## DAO Creation
 
 - [Aragon](https://aragon.org/) - Aragon is an open-source software used to maintain and create decentralized autonomous organizations (DAOs) on the Ethereum blockchain.
+- [Caper](https://caper.network/) - A Radix-native protocol for forming on-chain organizations where a group of people becomes an economy: continuous bonding-curve token issuance, a shared treasury, on-chain proposals and voting, and a built-in exit right that lets any member redeem their share of the treasury and leave.
 - [Ciety](https://www.ciety.xyz/) - Future Communication tool for WEB3 Game & DAO.
 - [Colony](https://colony.io/) - Colony makes it easy for people all over the world to build organizations together, online.
 - [Compound](https://docs.compound.finance/v2/governance/?ref=medium) - Application developers can build their own custom workflows and interfaces to facilitate the participation of their users and communities in Compound governance.
