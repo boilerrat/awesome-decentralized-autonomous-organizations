@@ -217,6 +217,7 @@ A DAO, or Decentralized Autonomous Organization, is a digital organization that 
 
 - [Angel List](https://angel.co/) - AngelList is a platform for startups.
 - [Cryptocurrencyjobs.co](https://cryptocurrencyjobs.co/) - The leading job board for blockchain jobs and cryptocurrency jobs.
+- [CryptoJobsHQ](https://cryptojobshq.com/) - Crypto and web3 job board; every listing is checked daily and filled or dead jobs are removed automatically.
 - [Opolis](https://opolis.co/) - A Member-Owned Employment Cooperative.
 - [Voice DAO](https://www.voicedao.fun/) - We help non-techies Onboard into the Web3 space.
 
